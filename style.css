@@ -1,0 +1,25 @@
+.container{
+    width: 500px;
+    margin: 100px auto;
+    box-shadow: 0 2px 4px gold;
+    padding: 10px;
+}
+
+.info{
+display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    align-items: center;
+}
+input{
+    width: 100%;
+}
+button{
+    background-color: blue; 
+    color: white;
+    padding: 5px 10px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+
+}
